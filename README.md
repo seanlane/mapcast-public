@@ -1,3 +1,5 @@
+Archived, see [ACKLAS](https://github.com/seanlane/acklas)
+
 # mapcast-public
 
 Repo for [Mapcast.xyz](https://mapcast.xyz)
